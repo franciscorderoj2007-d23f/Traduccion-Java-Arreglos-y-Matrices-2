@@ -1,0 +1,4 @@
+Abrir esta carpeta en NetBeans (File > Open Project).
+Source Packages > ejercicios.arreglos. Clic derecho en cada archivo > Run File.
+No cambiar los nombres de las clases. Si se solicita Main Class, seleccionar la clase deseada.
+Ejercicio 10: se aplica numero + (fila * columna), como indica el ejemplo del PDF.
